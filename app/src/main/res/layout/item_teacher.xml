@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    app:cardBackgroundColor="#FFFFFF"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="2dp"
+    app:strokeColor="#F1F5F9"
+    app:strokeWidth="1dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <ImageButton
+            android:id="@+id/btnDeleteTeacher"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:src="@drawable/ic_delete"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:tint="#BA1A1A" />
+
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/ivTeacherAvatar"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:scaleType="centerCrop"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:shapeAppearanceOverlay="@style/ShapeAppearance.App.Circle"
+            app:strokeColor="#C2C6D5"
+            app:strokeWidth="1dp"
+            android:src="@drawable/ic_person"/>
+
+        <TextView
+            android:id="@+id/tvTeacherName"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="8dp"
+            android:text="Dr. Sarah Wilson"
+            android:textColor="#191C1E"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toStartOf="@id/btnDeleteTeacher"
+            app:layout_constraintStart_toEndOf="@id/ivTeacherAvatar"
+            app:layout_constraintTop_toTopOf="@id/ivTeacherAvatar" />
+
+        <TextView
+            android:id="@+id/tvTeacherEmail"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:drawablePadding="4dp"
+            android:text="s.wilson@eduattend.com"
+            android:textColor="#424753"
+            android:textSize="12sp"
+            app:drawableStartCompat="@drawable/ic_mail_tiny"
+            app:layout_constraintEnd_toEndOf="@id/tvTeacherName"
+            app:layout_constraintStart_toStartOf="@id/tvTeacherName"
+            app:layout_constraintTop_toBottomOf="@id/tvTeacherName" />
+
+        <TextView
+            android:id="@+id/tvAssignedClass"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/bg_class_tag"
+            android:paddingHorizontal="12dp"
+            android:paddingVertical="4dp"
+            android:text="Class 10-B"
+            android:textColor="#004394"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="@id/tvTeacherName"
+            app:layout_constraintTop_toBottomOf="@id/tvTeacherEmail" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="26dp"
+            android:orientation="horizontal"
+            app:layout_constraintTop_toBottomOf="@id/ivTeacherAvatar">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnChangeClass"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginEnd="4dp"
+                android:text="Change Class"
+                android:textSize="12sp"
+                app:cornerRadius="8dp"
+                app:strokeColor="#727784" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnUnassign"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="4dp"
+                android:text="Unassign"
+                android:textColor="#424753"
+                android:textSize="12sp"
+                app:cornerRadius="8dp"
+                app:strokeColor="#727784" />
+        </LinearLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>

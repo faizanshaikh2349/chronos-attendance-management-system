@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET"/>
+    
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AttendanceManagementSystem"
+        tools:targetApi="31">
+        <activity
+            android:name=".ui.teacher.TeacherClassroomListActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.auth.RegisterActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.teacher.NoticeActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.admin.NotificationActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.admin.AddTeacherActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.admin.TeacherListActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.student.NotificationListActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.student.AttendanceViewActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.teacher.AttendanceActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.teacher.AddStudentActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.teacher.StudentListActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.admin.AddEditClassroomActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.admin.ClassroomListActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.student.StudentDashboardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.teacher.TeacherDashboardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.admin.AdminDashboardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.auth.LoginActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.auth.SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.AttendanceManagementSystem.Splash">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- The Background (The grey/empty part of the bar) -->
+    <item android:id="@android:id/background">
+        <shape>
+            <corners android:radius="10dp" />
+            <solid android:color="#E2E8F0" />
+        </shape>
+    </item>
+
+    <!-- The Progress (The blue/filled part of the bar) -->
+    <item android:id="@android:id/progress">
+        <clip>
+            <shape>
+                <corners android:radius="10dp" />
+                <solid android:color="#005AC1" />
+            </shape>
+        </clip>
+    </item>
+
+</layer-list>

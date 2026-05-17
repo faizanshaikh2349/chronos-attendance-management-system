@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "503934807161",
+    "project_id": "attendance-management-sy-ac300",
+    "storage_bucket": "attendance-management-sy-ac300.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:503934807161:android:30f2d4dd2099c66af938a8",
+        "android_client_info": {
+          "package_name": "com.fai88m.attendancemanagementsystem"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "503934807161-mdm3kmqs1lebd8rfpogpjg4kj7tb2ng5.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.fai88m.attendancemanagementsystem",
+            "certificate_hash": "1e077644152a8e9341d6369d804218c500f4bc1d"
+          }
+        },
+        {
+          "client_id": "503934807161-b887p9logerkgdvajg791orm0adfllr2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA3Zp1qTnAih5yLojLEB1dUvdJ8iD5byDI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "503934807161-b887p9logerkgdvajg791orm0adfllr2.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    <!-- Tailwind bg-[#005AC1] -->
+    <solid android:color="#005AC1" />
+
+    <!-- Optional: Add a border if you want the "ring-2" effect from your HTML -->
+    <stroke
+        android:width="2dp"
+        android:color="#005AC1" />
+</shape>
